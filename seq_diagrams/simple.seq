@@ -1,0 +1,8 @@
+Participant PayPal
+Participant Server\nApp
+Participant Router
+Participant PayPal\nClient
+PayPal->Server\nApp: IPN Sent
+Server\nApp->PayPal: IPN Handshake\nfinished
+Router->>Server\nApp: Poll for IPN
+Router->PayPal\nClient: IPN\nRequest
